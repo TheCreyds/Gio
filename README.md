@@ -39,3 +39,8 @@ Cada HTML importa el CSS externo con `@import` desde raw.githack. Copia el conte
 - `animadas/`: 15 HTML individuales con efectos y animaciones.
 - El acento visual usa `var(--grupo-color, currentColor)` para heredar el color del grupo.
 - Los efectos se desactivan cuando el usuario solicita movimiento reducido en su sistema.
+
+
+## Tercera colección: Giovanni × Bianca
+- `giovanni-bianca.css`: estilos compartidos con acento heredado del grupo.
+- `bianca-giovanni/`: cinco tablillas para escenas entre ambos, sin imponer una etiqueta concreta a su vínculo.
