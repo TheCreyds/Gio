@@ -1,0 +1,161 @@
+/* GIOVANNI / MAVZ — MOTION COLLECTION
+   Foroactivo · 15 tablillas animadas · CSS externo
+   Acento heredado del grupo · fondos transparentes · movimiento adaptable */
+
+.giom{--gm-accent:var(--grupo-color,currentColor);--gm-soft:rgba(128,128,128,.075);--gm-line:rgba(128,128,128,.32);--gm-faint:rgba(128,128,128,.12);position:relative;isolation:isolate;box-sizing:border-box;width:min(100%,640px);margin:20px auto;padding:0;color:inherit;font:400 12px/1.8 Arial,Helvetica,sans-serif;overflow:hidden}
+.giom *{box-sizing:border-box}
+.giom:before,.giom:after{pointer-events:none}
+.giom-head{position:relative;padding:24px 26px 15px}
+.giom-eyebrow{display:flex;align-items:center;gap:9px;margin:0 0 10px;color:var(--gm-accent);font:700 8px/1.2 Arial,sans-serif;letter-spacing:2.5px;text-transform:uppercase}
+.giom-eyebrow:before{content:"";width:23px;height:1px;background:currentColor}
+.giom-title{position:relative;margin:0;font:700 clamp(27px,5vw,43px)/.98 Georgia,serif;letter-spacing:-1.5px}
+.giom-sub{margin:9px 0 0;color:inherit;opacity:.62;font:italic 11px/1.5 Georgia,serif}
+.giom-body{position:relative;padding:17px 26px 21px}
+.giom-copy{margin:0;font:400 12px/1.9 Arial,Helvetica,sans-serif}
+.giom-copy p{margin:0 0 10px}.giom-copy p:last-child{margin-bottom:0}
+.giom-copy b,.giom-copy strong{color:var(--gm-accent)}
+.giom-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 26px 15px;border-top:1px solid var(--gm-line);font:700 8px/1.3 Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase;opacity:.75}
+.giom-label{display:inline-block;padding:4px 8px;border:1px solid var(--gm-line);color:var(--gm-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase}
+.giom-index{color:var(--gm-accent);font:700 10px/1 Arial,sans-serif;letter-spacing:1px}
+.giom-rule{height:1px;margin:0 26px;background:var(--gm-line)}
+.giom-scan{position:absolute;inset:0;z-index:-1;background:linear-gradient(110deg,transparent 20%,rgba(128,128,128,.08) 48%,transparent 70%);transform:translateX(-120%);animation:gm-scan 7s ease-in-out infinite}
+@keyframes gm-scan{0%,22%{transform:translateX(-120%)}55%,100%{transform:translateX(120%)}}
+@media(max-width:480px){.giom-head{padding:19px 18px 13px}.giom-body{padding:14px 18px 17px}.giom-foot{padding:10px 18px 13px}.giom-rule{margin:0 18px}}
+
+/* 01 — CYPHER PULSE: bass pulse and equalizer */
+.giom-cypher{border-left:3px solid var(--gm-accent);background:linear-gradient(90deg,var(--gm-soft),transparent 78%)}
+.giom-cypher .giom-head{padding-bottom:11px}
+.giom-cypher .giom-title{font-family:Arial,sans-serif;font-size:clamp(34px,6vw,51px);font-weight:900;letter-spacing:-2px;text-transform:uppercase}
+.giom-cypher .giom-beat{display:flex;align-items:center;gap:4px;height:25px;margin-top:17px}
+.giom-cypher .giom-beat i{width:3px;height:7px;background:var(--gm-accent);animation:gm-beat .75s ease-in-out infinite alternate}
+.giom-cypher .giom-beat i:nth-child(3n){animation-delay:-.3s}.giom-cypher .giom-beat i:nth-child(2n){animation-delay:-.5s}
+@keyframes gm-beat{to{height:23px;opacity:.48;transform:scaleY(.7)}}
+.giom-cypher .giom-body{border-top:1px solid var(--gm-line)}
+
+/* 02 — FREQUENCY: travelling light line */
+.giom-frequency{border:1px solid var(--gm-line);background:rgba(128,128,128,.035)}
+.giom-frequency .giom-spectrum{position:relative;height:3px;margin:0 26px 0;overflow:hidden;background:var(--gm-faint)}
+.giom-frequency .giom-spectrum:after{content:"";position:absolute;inset:0;width:32%;background:var(--gm-accent);box-shadow:0 0 12px var(--gm-accent);animation:gm-frequency 3.2s ease-in-out infinite}
+@keyframes gm-frequency{0%{transform:translateX(-110%)}100%{transform:translateX(420%)}}
+.giom-frequency .giom-title{font-family:Arial,sans-serif;font-weight:900;letter-spacing:-1.8px}
+.giom-frequency .giom-head{padding-top:19px}
+.giom-frequency .giom-foot{justify-content:flex-start}
+
+/* 03 — GLITCH VERSE: fractured typography */
+.giom-glitch{border-top:1px solid var(--gm-line);border-bottom:1px solid var(--gm-line)}
+.giom-glitch .giom-head{padding-top:27px}
+.giom-glitch .giom-title{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-2px}
+.giom-glitch .giom-title:before,.giom-glitch .giom-title:after{content:attr(data-text);position:absolute;left:0;top:0;width:100%;overflow:hidden;clip-path:inset(0 0 60% 0);opacity:.5;color:var(--gm-accent);animation:gm-glitch 4s steps(1,end) infinite}
+.giom-glitch .giom-title:after{clip-path:inset(55% 0 0 0);animation-delay:-2s}
+@keyframes gm-glitch{0%,87%,100%{transform:translateX(0);opacity:0}88%{transform:translateX(3px);opacity:.65}90%{transform:translateX(-3px);opacity:.5}93%{transform:translateX(1px);opacity:.7}}
+.giom-glitch .giom-body{padding-top:12px}
+
+/* 04 — VINYL ORBIT: spinning record */
+.giom-vinyl{display:grid;grid-template-columns:112px 1fr;align-items:center;gap:17px;border:1px solid var(--gm-line);background:var(--gm-soft)}
+.giom-vinyl .giom-disc{position:relative;width:100px;height:100px;margin:15px 0 15px 18px;border:1px solid var(--gm-line);border-radius:50%;background:repeating-radial-gradient(circle,transparent 0 5px,rgba(128,128,128,.26) 5.5px 6px);animation:gm-spin 9s linear infinite}
+.giom-vinyl .giom-disc:before{content:"";position:absolute;inset:36px;border-radius:50%;background:var(--gm-accent);opacity:.8;box-shadow:0 0 12px rgba(128,128,128,.2)}
+.giom-vinyl .giom-disc:after{content:"";position:absolute;inset:47px;border-radius:50%;background:currentColor;opacity:.7}
+@keyframes gm-spin{to{transform:rotate(360deg)}}
+.giom-vinyl .giom-head{padding:15px 19px 5px 0}
+.giom-vinyl .giom-body{padding:8px 19px 15px 0}
+.giom-vinyl .giom-title{font-size:30px}
+.giom-vinyl .giom-foot{grid-column:1/-1;padding-top:10px}
+
+/* 05 — STREETLIGHT: moving street glow */
+.giom-street{border-left:1px solid var(--gm-line);border-right:1px solid var(--gm-line);background:linear-gradient(115deg,transparent 0 30%,var(--gm-soft) 65%,transparent)}
+.giom-street:before{content:"";position:absolute;top:-40%;bottom:-40%;left:-35%;width:22%;z-index:-1;transform:rotate(22deg);background:linear-gradient(90deg,transparent,rgba(128,128,128,.19),transparent);animation:gm-street 6s ease-in-out infinite}
+@keyframes gm-street{0%,15%{left:-35%;opacity:0}35%{opacity:1}80%,100%{left:125%;opacity:0}}
+.giom-street .giom-title{font-family:Arial,sans-serif;font-weight:300;font-size:45px;letter-spacing:-2px}
+.giom-street .giom-head{padding-bottom:20px}
+.giom-street .giom-body{border-top:1px solid var(--gm-line)}
+
+/* 06 — BEAT DROP: expanding pulse rings */
+.giom-drop{border-top:2px solid var(--gm-accent);background:rgba(128,128,128,.04)}
+.giom-drop .giom-head{padding-left:30px}
+.giom-drop .giom-pulse{position:absolute;right:28px;top:25px;width:34px;height:34px;border:1px solid var(--gm-accent);border-radius:50%}
+.giom-drop .giom-pulse:before,.giom-drop .giom-pulse:after{content:"";position:absolute;inset:-1px;border:1px solid var(--gm-accent);border-radius:50%;animation:gm-ring 2.4s ease-out infinite}
+.giom-drop .giom-pulse:after{animation-delay:1.2s}
+@keyframes gm-ring{0%{transform:scale(1);opacity:.65}100%{transform:scale(2.6);opacity:0}}
+.giom-drop .giom-title{font-weight:400;font-size:40px}
+.giom-drop .giom-body{padding-left:30px}
+
+/* 07 — BATTLE CLOCK: rotating countdown ring */
+.giom-clock{border:1px solid var(--gm-line);background:linear-gradient(130deg,var(--gm-soft),transparent 72%)}
+.giom-clock .giom-head{padding-right:92px}
+.giom-clock .giom-count{position:absolute;right:25px;top:23px;width:50px;height:50px;border:2px solid var(--gm-line);border-top-color:var(--gm-accent);border-right-color:var(--gm-accent);border-radius:50%;animation:gm-clock 4s linear infinite}
+.giom-clock .giom-count:after{content:"";position:absolute;inset:8px;border:1px dashed var(--gm-accent);border-radius:50%;animation:gm-clock 7s linear infinite reverse}
+@keyframes gm-clock{to{transform:rotate(360deg)}}
+.giom-clock .giom-title{font-family:Arial,sans-serif;font-size:36px;font-weight:900;text-transform:uppercase}
+.giom-clock .giom-foot{border-top:1px dashed var(--gm-line)}
+
+/* 08 — TRACKLIST: moving tape of track names */
+.giom-track{border:1px solid var(--gm-line);background:rgba(128,128,128,.035)}
+.giom-track .giom-tape{display:flex;gap:25px;white-space:nowrap;overflow:hidden;padding:8px 0;border-top:1px solid var(--gm-line);border-bottom:1px solid var(--gm-line);color:var(--gm-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase}
+.giom-track .giom-tape span{flex:none;animation:gm-tape 13s linear infinite}
+@keyframes gm-tape{to{transform:translateX(-180px)}}
+.giom-track .giom-title{font-family:Arial,sans-serif;font-weight:800;font-size:32px}
+.giom-track .giom-body{padding-top:14px}
+
+/* 09 — AFTER HOURS: studio ambient glow */
+.giom-after{border:1px solid var(--gm-line);background:radial-gradient(ellipse at 82% 15%,rgba(128,128,128,.16),transparent 42%)}
+.giom-after:before{content:"";position:absolute;right:-50px;top:-75px;width:210px;height:210px;border-radius:50%;border:1px solid var(--gm-line);box-shadow:0 0 0 14px rgba(128,128,128,.025),0 0 0 28px rgba(128,128,128,.02);animation:gm-breathe 5s ease-in-out infinite}
+@keyframes gm-breathe{50%{transform:scale(1.13);opacity:.45}}
+.giom-after .giom-title{font-size:36px;font-weight:400}
+.giom-after .giom-body{max-width:560px}
+
+/* 10 — CAMPUS RUSH: sliding schedule markers */
+.giom-campus{border-left:2px solid var(--gm-accent);background:linear-gradient(90deg,var(--gm-soft),transparent 70%)}
+.giom-campus .giom-timeline{display:flex;gap:7px;align-items:center;margin-top:16px}
+.giom-campus .giom-timeline i{display:block;height:3px;flex:1;background:var(--gm-line);position:relative;overflow:hidden}
+.giom-campus .giom-timeline i:after{content:"";position:absolute;inset:0;background:var(--gm-accent);transform:translateX(-105%);animation:gm-timeline 2.8s ease-in-out infinite}
+.giom-campus .giom-timeline i:nth-child(2):after{animation-delay:.45s}.giom-campus .giom-timeline i:nth-child(3):after{animation-delay:.9s}.giom-campus .giom-timeline i:nth-child(4):after{animation-delay:1.35s}
+@keyframes gm-timeline{60%,100%{transform:translateX(105%)}}
+.giom-campus .giom-title{font-family:Arial,sans-serif;font-size:34px;font-weight:900;letter-spacing:-1.5px}
+.giom-campus .giom-body{padding-top:13px}
+
+/* 11 — LOST SIGNAL: language glitch */
+.giom-signal{border:1px dashed var(--gm-line)}
+.giom-signal .giom-error{display:inline-block;margin-top:12px;padding:6px 10px;border:1px solid var(--gm-accent);color:var(--gm-accent);font:700 9px/1 Arial,sans-serif;letter-spacing:2px;text-transform:uppercase;animation:gm-error 2.5s steps(2,end) infinite}
+@keyframes gm-error{0%,100%{opacity:1;transform:translateX(0)}25%{opacity:.45;transform:translateX(-2px)}50%{opacity:1;transform:translateX(2px)}75%{opacity:.65;transform:translateX(0)}}
+.giom-signal .giom-title{font-family:Arial,sans-serif;font-weight:900;font-size:35px;text-transform:uppercase}
+.giom-signal .giom-body{padding-top:10px}
+
+/* 12 — REPLAY: orbiting loop and repeat */
+.giom-replay{border-top:1px solid var(--gm-line);border-bottom:1px solid var(--gm-line)}
+.giom-replay .giom-head{padding-right:100px}
+.giom-replay .giom-loop{position:absolute;right:24px;top:26px;width:54px;height:54px;border:2px dashed var(--gm-accent);border-radius:50%;animation:gm-spin 8s linear infinite}
+.giom-replay .giom-loop:after{content:"↻";position:absolute;inset:0;display:grid;place-items:center;color:var(--gm-accent);font:30px/1 Arial,sans-serif;animation:gm-spin 8s linear infinite reverse}
+.giom-replay .giom-title{font-size:40px;font-style:italic;font-weight:400}
+.giom-replay .giom-body{padding-top:8px}
+
+/* 13 — HOME SIGNAL: soft radio wave */
+.giom-home{background:linear-gradient(105deg,var(--gm-soft),transparent 80%);border-left:3px solid var(--gm-accent)}
+.giom-home .giom-head{padding-right:104px}
+.giom-home .giom-wave{position:absolute;right:24px;top:30px;width:64px;height:50px;overflow:hidden}
+.giom-home .giom-wave:before,.giom-home .giom-wave:after{content:"";position:absolute;top:50%;left:50%;width:12px;height:12px;border:1px solid var(--gm-accent);border-radius:50%;transform:translate(-50%,-50%);animation:gm-wave 2.4s ease-out infinite}
+.giom-home .giom-wave:after{animation-delay:1.2s}
+@keyframes gm-wave{0%{width:8px;height:8px;opacity:.9}100%{width:70px;height:70px;opacity:0}}
+.giom-home .giom-title{font-weight:400;font-size:39px}
+.giom-home .giom-body{border-top:1px solid var(--gm-line)}
+
+/* 14 — NO FILTER: animated underline and clean snap */
+.giom-raw{border:1px solid var(--gm-line);background:rgba(128,128,128,.045)}
+.giom-raw .giom-head{padding-bottom:19px}
+.giom-raw .giom-title{display:inline-block;font-family:Arial,sans-serif;font-size:39px;font-weight:900;letter-spacing:-2px;text-transform:uppercase}
+.giom-raw .giom-title:after{content:"";display:block;width:24%;height:3px;margin-top:8px;background:var(--gm-accent);animation:gm-underline 3.4s ease-in-out infinite alternate}
+@keyframes gm-underline{to{width:100%}}
+.giom-raw .giom-body{border-top:1px solid var(--gm-line)}
+
+/* 15 — STAGE LIGHTS: slow moving stage beams */
+.giom-stage{border-bottom:2px solid var(--gm-accent);background:linear-gradient(180deg,rgba(128,128,128,.1),transparent 75%)}
+.giom-stage:before,.giom-stage:after{content:"";position:absolute;z-index:-1;top:-100px;width:130px;height:300px;background:linear-gradient(180deg,rgba(128,128,128,.18),transparent);filter:blur(12px);transform-origin:top center;pointer-events:none}
+.giom-stage:before{left:18%;animation:gm-beam 7s ease-in-out infinite alternate}
+.giom-stage:after{right:18%;animation:gm-beam 8s ease-in-out infinite alternate-reverse}
+@keyframes gm-beam{to{transform:rotate(27deg);opacity:.35}}
+.giom-stage .giom-head{text-align:center;padding-top:27px}
+.giom-stage .giom-eyebrow{justify-content:center}
+.giom-stage .giom-title{font-family:Arial,sans-serif;font-weight:900;font-size:clamp(34px,6vw,48px);letter-spacing:-2px;text-transform:uppercase}
+.giom-stage .giom-body{text-align:center;padding:16px 32px 22px}
+.giom-stage .giom-foot{justify-content:center}
+
+@media(prefers-reduced-motion:reduce){.giom *, .giom:before,.giom:after,.giom *:before,.giom *:after{animation:none!important;transition:none!important}}
