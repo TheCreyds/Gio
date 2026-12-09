@@ -32,3 +32,10 @@ Cada HTML importa el CSS externo con `@import` desde raw.githack. Copia el conte
 13. Casa
 14. Sin filtro
 15. En vivo
+
+
+## Segunda colección: animadas
+- `giovanni-animaciones.css`: hoja de estilos independiente para la colección animada.
+- `animadas/`: 15 HTML individuales con efectos y animaciones.
+- El acento visual usa `var(--grupo-color, currentColor)` para heredar el color del grupo.
+- Los efectos se desactivan cuando el usuario solicita movimiento reducido en su sistema.
