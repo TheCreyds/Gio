@@ -1,0 +1,85 @@
+/* GIOVANNI × BIANCA — NOT OFFICIAL, NOT NOTHING
+   Foroactivo · colección de pareja no oficial
+   Acento adaptable al color de grupo · transparencias · animaciones moderadas */
+
+.gbp{--gbp-accent:var(--grupo-color,currentColor);--gbp-line:rgba(128,128,128,.32);--gbp-soft:rgba(128,128,128,.07);--gbp-faint:rgba(128,128,128,.12);box-sizing:border-box;position:relative;isolation:isolate;width:min(100%,640px);margin:20px auto;padding:0;color:inherit;font:400 12px/1.85 Arial,Helvetica,sans-serif;overflow:hidden}
+.gbp *{box-sizing:border-box}
+.gbp-head{position:relative;padding:24px 26px 15px}
+.gbp-kicker{display:flex;align-items:center;gap:8px;margin:0 0 11px;color:var(--gbp-accent);font:700 8px/1.2 Arial,sans-serif;letter-spacing:2.3px;text-transform:uppercase}
+.gbp-kicker:before{content:"";display:block;width:20px;height:1px;background:currentColor}
+.gbp-title{margin:0;font:400 clamp(28px,5vw,43px)/1 Georgia,serif;letter-spacing:-1.2px}
+.gbp-sub{margin:9px 0 0;opacity:.65;font:italic 11px/1.5 Georgia,serif}
+.gbp-body{position:relative;padding:16px 26px 21px}
+.gbp-copy{margin:0;font:400 12px/1.9 Arial,Helvetica,sans-serif}
+.gbp-copy p{margin:0 0 10px}.gbp-copy p:last-child{margin-bottom:0}
+.gbp-copy b,.gbp-copy strong{color:var(--gbp-accent)}
+.gbp-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 26px 15px;border-top:1px solid var(--gbp-line);font:700 8px/1.3 Arial,sans-serif;letter-spacing:1.4px;text-transform:uppercase;opacity:.72}
+.gbp-tag{display:inline-block;padding:4px 8px;border:1px solid var(--gbp-line);color:var(--gbp-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.gbp-index{color:var(--gbp-accent);font:700 10px/1 Arial,sans-serif;letter-spacing:1px}
+@media(max-width:480px){.gbp-head{padding:18px 18px 12px}.gbp-body{padding:14px 18px 17px}.gbp-foot{padding:10px 18px 13px}}
+
+/* 01 — TYPING...: chat, typing dots and unspoken reply */
+.gbp-chat{border:1px solid var(--gbp-line);background:linear-gradient(110deg,var(--gbp-soft),transparent 72%)}
+.gbp-chat .gbp-head{padding-bottom:13px}
+.gbp-chat .gbp-title{font-family:Arial,sans-serif;font-weight:800;letter-spacing:-1.8px}
+.gbp-chat .gbp-thread{display:flex;flex-direction:column;gap:8px;padding:0 26px 17px}
+.gbp-chat .gbp-bubble{max-width:78%;padding:9px 12px;border:1px solid var(--gbp-line);font:400 10px/1.5 Arial,sans-serif}
+.gbp-chat .gbp-bubble-a{align-self:flex-start;border-radius:2px 12px 12px 12px}
+.gbp-chat .gbp-bubble-b{align-self:flex-end;border-color:var(--gbp-accent);border-radius:12px 2px 12px 12px}
+.gbp-chat .gbp-typing{display:flex;align-items:center;gap:4px;width:48px;padding:10px 12px;border:1px solid var(--gbp-line);border-radius:12px}
+.gbp-chat .gbp-typing i{display:block;width:4px;height:4px;border-radius:50%;background:var(--gbp-accent);animation:gbp-dot 1s ease-in-out infinite}
+.gbp-chat .gbp-typing i:nth-child(2){animation-delay:.16s}.gbp-chat .gbp-typing i:nth-child(3){animation-delay:.32s}
+@keyframes gbp-dot{0%,60%,100%{opacity:.3;transform:translateY(0)}30%{opacity:1;transform:translateY(-4px)}}
+.gbp-chat .gbp-body{border-top:1px solid var(--gbp-line)}
+
+/* 02 — JUST A COFFEE?: casual invitation with a moving underline */
+.gbp-coffee{border-left:2px solid var(--gbp-accent);background:linear-gradient(90deg,var(--gbp-soft),transparent 75%)}
+.gbp-coffee .gbp-head{padding:27px 29px 17px}
+.gbp-coffee .gbp-title{font-size:42px;font-style:italic}
+.gbp-coffee .gbp-sub{max-width:320px}
+.gbp-coffee .gbp-cup{position:absolute;right:31px;top:29px;width:34px;height:27px;border:1px solid var(--gbp-accent);border-radius:2px 2px 10px 10px;opacity:.8}
+.gbp-coffee .gbp-cup:after{content:"";position:absolute;right:-10px;top:5px;width:10px;height:12px;border:1px solid var(--gbp-accent);border-left:0;border-radius:0 9px 9px 0}
+.gbp-coffee .gbp-steam{position:absolute;right:37px;top:17px;display:flex;gap:7px}
+.gbp-coffee .gbp-steam i{display:block;width:1px;height:10px;background:var(--gbp-accent);opacity:.5;animation:gbp-steam 2.2s ease-in-out infinite}
+.gbp-coffee .gbp-steam i:nth-child(2){animation-delay:.7s}
+@keyframes gbp-steam{0%,100%{transform:translateY(4px);opacity:0}50%{transform:translateY(-5px);opacity:.65}}
+.gbp-coffee .gbp-body{border-top:1px solid var(--gbp-line)}
+
+/* 03 — CLOSE ENOUGH: two shifting frames, near but not quite */
+.gbp-close{border:1px solid var(--gbp-line);background:rgba(128,128,128,.035)}
+.gbp-close .gbp-head{padding-right:100px}
+.gbp-close .gbp-title{font-size:38px}
+.gbp-close .gbp-frames{position:absolute;right:26px;top:25px;width:62px;height:59px}
+.gbp-close .gbp-frame{position:absolute;display:block;width:37px;height:47px;border:1px solid var(--gbp-accent);background:transparent}
+.gbp-close .gbp-frame:first-child{left:0;top:0;transform:rotate(-8deg);animation:gbp-frame-a 4s ease-in-out infinite}
+.gbp-close .gbp-frame:last-child{right:0;bottom:0;transform:rotate(8deg);animation:gbp-frame-b 4s ease-in-out infinite}
+@keyframes gbp-frame-a{0%,100%{transform:translate(0,0) rotate(-8deg)}50%{transform:translate(5px,2px) rotate(-3deg)}}
+@keyframes gbp-frame-b{0%,100%{transform:translate(0,0) rotate(8deg)}50%{transform:translate(-5px,-2px) rotate(3deg)}}
+.gbp-close .gbp-line{height:1px;margin:0 26px;background:var(--gbp-line);transform-origin:left;animation:gbp-grow 3.6s ease-in-out infinite alternate}
+@keyframes gbp-grow{from{transform:scaleX(.2);opacity:.3}to{transform:scaleX(1);opacity:1}}
+.gbp-close .gbp-body{padding-top:17px}
+
+/* 04 — UNSENT: folded note with a soft reveal */
+.gbp-unsent{border-top:1px solid var(--gbp-line);border-bottom:1px solid var(--gbp-line)}
+.gbp-unsent .gbp-head{padding-left:32px}
+.gbp-unsent .gbp-title{font-size:40px;font-style:italic}
+.gbp-unsent .gbp-paper{position:relative;margin:2px 26px 18px;padding:13px 16px;border:1px solid var(--gbp-line);background:rgba(128,128,128,.045);overflow:hidden}
+.gbp-unsent .gbp-paper:after{content:"";position:absolute;top:0;bottom:0;left:-45%;width:35%;background:linear-gradient(90deg,transparent,rgba(128,128,128,.15),transparent);transform:skewX(-18deg);animation:gbp-note 5s ease-in-out infinite}
+@keyframes gbp-note{0%,20%{left:-45%}75%,100%{left:125%}}
+.gbp-unsent .gbp-paper small{display:block;margin-bottom:7px;color:var(--gbp-accent);font:700 8px/1 Arial,sans-serif;letter-spacing:1.8px;text-transform:uppercase}
+.gbp-unsent .gbp-paper span{font:italic 12px/1.6 Georgia,serif;opacity:.8}
+.gbp-unsent .gbp-body{padding-top:0}
+
+/* 05 — NO NAME FOR THIS: hovering status light and unfinished label */
+.gbp-unnamed{border:1px solid var(--gbp-line);background:linear-gradient(135deg,var(--gbp-soft),transparent 65%)}
+.gbp-unnamed .gbp-head{text-align:center;padding-top:27px}
+.gbp-unnamed .gbp-kicker{justify-content:center}
+.gbp-unnamed .gbp-title{font-size:clamp(29px,5vw,44px)}
+.gbp-unnamed .gbp-title em{font-weight:400;color:var(--gbp-accent)}
+.gbp-unnamed .gbp-status{display:inline-flex;align-items:center;gap:8px;margin-top:15px;padding:6px 11px;border:1px solid var(--gbp-line);font:700 8px/1 Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.gbp-unnamed .gbp-status i{display:block;width:6px;height:6px;border-radius:50%;background:var(--gbp-accent);box-shadow:0 0 0 0 rgba(128,128,128,.25);animation:gbp-status 2s ease-out infinite}
+@keyframes gbp-status{0%{box-shadow:0 0 0 0 rgba(128,128,128,.3)}100%{box-shadow:0 0 0 8px rgba(128,128,128,0)}}
+.gbp-unnamed .gbp-body{text-align:center;padding:18px 32px 22px}
+.gbp-unnamed .gbp-foot{justify-content:center}
+
+@media(prefers-reduced-motion:reduce){.gbp *, .gbp:before,.gbp:after,.gbp *:before,.gbp *:after{animation:none!important;transition:none!important}}
