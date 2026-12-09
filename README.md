@@ -51,3 +51,10 @@ Cada HTML importa el CSS externo con `@import` desde raw.githack. Copia el conte
 - `bianca-giovanni-ii/`: cinco HTML individuales listos para Foroactivo.
 - Temas: conversación que se alarga, invitación casual, recuerdos compartidos, mensajes no enviados y una relación todavía sin etiqueta.
 - Acento mediante `var(--grupo-color, currentColor)`; fondos transparentes y movimiento reducido compatible.
+
+## Quinta colección: Giovanni × Bianca — Navidad, más cerca
+- `giovanni-bianca-navidad.css`: hoja de estilos externa e independiente para siete tablillas navideñas.
+- `bianca-giovanni-navidad/`: siete HTML listos para pegar en Foroactivo.
+- Escenas: abrigo compartido, chocolate caliente, ventana de diciembre, playlist, regalo, luces navideñas y medianoche.
+- La colección refleja más confianza y cercanía entre ambos sin definirlos como pareja oficial.
+- Fondos transparentes, acento heredado mediante `var(--grupo-color,currentColor)` y animaciones compatibles con movimiento reducido.
