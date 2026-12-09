@@ -153,3 +153,6 @@
 .gio-live .gio-foot{justify-content:center;border-top:1px solid var(--gio-line)}
 
 @media(prefers-reduced-motion:reduce){.gio-loop .gio-play i{animation:none}.gio-live:before,.gio-live:after{filter:none}}
+
+/* Static waveform bars: dimensions kept in the external stylesheet. */
+.gio-play.gio-bars i:nth-child(1){height:8px}.gio-play.gio-bars i:nth-child(2){height:15px}.gio-play.gio-bars i:nth-child(3){height:11px}.gio-play.gio-bars i:nth-child(4){height:20px}.gio-play.gio-bars i:nth-child(5){height:9px}.gio-play.gio-bars i:nth-child(6){height:17px}.gio-play.gio-bars i:nth-child(7){height:12px}.gio-play.gio-bars i:nth-child(8){height:22px}.gio-play.gio-bars i:nth-child(9){height:7px}.gio-play.gio-bars i:nth-child(10){height:14px}
