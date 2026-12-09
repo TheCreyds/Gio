@@ -44,3 +44,10 @@ Cada HTML importa el CSS externo con `@import` desde raw.githack. Copia el conte
 ## Tercera colección: Giovanni × Bianca
 - `giovanni-bianca.css`: estilos compartidos con acento heredado del grupo.
 - `bianca-giovanni/`: cinco tablillas para escenas entre ambos, sin imponer una etiqueta concreta a su vínculo.
+
+
+## Cuarta colección: Giovanni × Bianca II — vínculo no oficial
+- `giovanni-bianca-ii.css`: CSS nuevo e independiente para cinco diseños de pareja no oficial.
+- `bianca-giovanni-ii/`: cinco HTML individuales listos para Foroactivo.
+- Temas: conversación que se alarga, invitación casual, recuerdos compartidos, mensajes no enviados y una relación todavía sin etiqueta.
+- Acento mediante `var(--grupo-color, currentColor)`; fondos transparentes y movimiento reducido compatible.
