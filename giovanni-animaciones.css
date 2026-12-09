@@ -159,3 +159,34 @@
 .giom-stage .giom-foot{justify-content:center}
 
 @media(prefers-reduced-motion:reduce){.giom *, .giom:before,.giom:after,.giom *:before,.giom *:after{animation:none!important;transition:none!important}}
+
+
+/* COMPATIBILITY REWORK — 05 / 06 / 13
+   Los elementos de luz y ondas pasan a nodos HTML reales para mejorar
+   la compatibilidad con los editores y motores de Foroactivo. */
+
+/* 05 — STREETLIGHT: barrido con elemento propio, sin pseudo-elementos */
+.giom-street{position:relative;overflow:hidden;background:linear-gradient(115deg,transparent 0 30%,var(--gm-soft) 65%,transparent)}
+.giom-street .giom-streetbeam{position:absolute;z-index:0;top:-45%;bottom:-45%;left:-38%;display:block;width:26%;background:linear-gradient(90deg,transparent,rgba(128,128,128,.24),transparent);transform:rotate(22deg);animation:gm-streetbeam 6s ease-in-out infinite;pointer-events:none}
+.giom-street>.giom-head,.giom-street>.giom-body,.giom-street>.giom-foot{position:relative;z-index:1}
+@keyframes gm-streetbeam{0%,12%{left:-38%;opacity:0}32%{opacity:1}78%,100%{left:128%;opacity:0}}
+
+/* 06 — BEAT DROP: dos anillos HTML, no pseudo-elementos */
+.giom-drop{position:relative;overflow:hidden;border-top:2px solid var(--gm-accent);background:rgba(128,128,128,.04)}
+.giom-drop .giom-head{padding-left:30px}
+.giom-drop .giom-pulse{position:absolute;right:28px;top:25px;display:block;width:34px;height:34px;border:1px solid var(--gm-accent);border-radius:50%}
+.giom-drop .giom-pulse i{position:absolute;inset:-1px;display:block;border:1px solid var(--gm-accent);border-radius:50%;animation:gm-ring-real 2.4s ease-out infinite}
+.giom-drop .giom-pulse i:nth-child(2){animation-delay:1.2s}
+@keyframes gm-ring-real{0%{transform:scale(1);opacity:.7}100%{transform:scale(2.8);opacity:0}}
+.giom-drop .giom-title{font-weight:400;font-size:40px}
+.giom-drop .giom-body{padding-left:30px}
+
+/* 13 — HOME SIGNAL: ondas reales como nodos HTML */
+.giom-home{position:relative;overflow:hidden;background:linear-gradient(105deg,var(--gm-soft),transparent 80%);border-left:3px solid var(--gm-accent)}
+.giom-home .giom-head{padding-right:104px}
+.giom-home .giom-wave{position:absolute;right:24px;top:25px;display:block;width:64px;height:64px;overflow:visible}
+.giom-home .giom-wave i{position:absolute;left:50%;top:50%;display:block;width:10px;height:10px;border:1px solid var(--gm-accent);border-radius:50%;transform:translate(-50%,-50%);animation:gm-wave-real 2.5s ease-out infinite}
+.giom-home .giom-wave i:nth-child(2){animation-delay:1.25s}
+@keyframes gm-wave-real{0%{width:10px;height:10px;opacity:.85}100%{width:62px;height:62px;opacity:0}}
+.giom-home .giom-title{font-weight:400;font-size:39px}
+.giom-home .giom-body{border-top:1px solid var(--gm-line)}
