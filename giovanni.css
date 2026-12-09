@@ -1,0 +1,155 @@
+/* GIOVANNI / MAVZ — PERSONAL TABLES
+   Foroactivo · CSS externo · fondos transparentes · color adaptable
+   Personalidad: freestyle, música, competencia, skate, humor y raíces argentinas. */
+
+.gio{--gio-accent:var(--grupo-color,#c6ef63);--gio-muted:color-mix(in srgb,currentColor 58%,transparent);--gio-line:color-mix(in srgb,currentColor 24%,transparent);box-sizing:border-box;position:relative;width:min(100%,620px);margin:18px auto;padding:0;color:inherit;font:400 13px/1.75 Arial,Helvetica,sans-serif;isolation:isolate;overflow:hidden}
+.gio *{box-sizing:border-box}
+.gio a{color:inherit;text-decoration:none}
+.gio-head{position:relative;padding:20px 23px 14px}
+.gio-kicker{display:flex;align-items:center;gap:9px;margin:0 0 9px;color:var(--gio-accent);font:700 9px/1.2 Arial,sans-serif;letter-spacing:2.3px;text-transform:uppercase}
+.gio-kicker:before{content:"";display:block;width:22px;height:2px;background:var(--gio-accent)}
+.gio-title{margin:0;font:700 clamp(25px,5vw,39px)/.98 Georgia,serif;letter-spacing:-1.2px}
+.gio-sub{margin:8px 0 0;color:var(--gio-muted);font:italic 11px/1.5 Georgia,serif}
+.gio-body{position:relative;padding:16px 23px 20px}
+.gio-copy{margin:0;font:400 12px/1.85 Arial,sans-serif}
+.gio-copy b,.gio-copy strong{color:var(--gio-accent);font-weight:700}
+.gio-rule{height:1px;margin:0 23px;background:var(--gio-line)}
+.gio-foot{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:11px 23px 16px;color:var(--gio-muted);font:700 8px/1.3 Arial,sans-serif;letter-spacing:1.7px;text-transform:uppercase}
+.gio-num{color:var(--gio-accent);font:700 10px/1 Arial,sans-serif;letter-spacing:1px}
+.gio-tag{display:inline-block;padding:4px 8px;border:1px solid var(--gio-line);border-radius:2px;color:var(--gio-muted);font:700 8px/1 Arial,sans-serif;letter-spacing:1.2px;text-transform:uppercase}
+.gio-mark{color:var(--gio-accent)}
+.gio-line{display:block;width:42px;height:2px;margin:14px 0;background:var(--gio-accent)}
+.gio-copy p{margin:0 0 10px}.gio-copy p:last-child{margin-bottom:0}
+@media(max-width:480px){.gio-head{padding:17px 17px 12px}.gio-body{padding:14px 17px 17px}.gio-foot{padding:10px 17px 14px}.gio-rule{margin:0 17px}}
+
+/* 01 — PLAZA 3 AM: el origen, las rondas y el freestyle */
+.gio-plaza{border-left:3px solid var(--gio-accent);background:linear-gradient(90deg,rgba(128,128,128,.07),transparent 78%)}
+.gio-plaza .gio-head{padding-top:24px}
+.gio-plaza .gio-title{max-width:390px;text-transform:uppercase;letter-spacing:-1.7px}
+.gio-plaza .gio-body{padding-top:12px}
+.gio-plaza .gio-num{position:absolute;right:22px;top:19px;font-size:28px;opacity:.35}
+.gio-plaza .gio-foot{border-top:1px solid var(--gio-line)}
+
+/* 02 — MAVZ SESSION: estudio, grabación y producción */
+.gio-session{border:1px solid var(--gio-line);background:rgba(128,128,128,.045)}
+.gio-session:before{content:"";display:block;height:5px;background:repeating-linear-gradient(90deg,var(--gio-accent) 0 3px,transparent 3px 8px);opacity:.8}
+.gio-session .gio-head{display:grid;grid-template-columns:1fr auto;align-items:end;gap:12px}
+.gio-session .gio-title{font-family:Arial,sans-serif;font-weight:900;letter-spacing:-1.7px;text-transform:uppercase}
+.gio-session .gio-disc{width:55px;height:55px;border-radius:50%;border:1px solid var(--gio-line);background:repeating-radial-gradient(circle,transparent 0 5px,var(--gio-line) 5.5px 6px);position:relative}
+.gio-session .gio-disc:after{content:"";position:absolute;inset:23px;border-radius:50%;background:var(--gio-accent)}
+.gio-session .gio-body{border-top:1px solid var(--gio-line)}
+
+/* 03 — REPEAT: una canción que no sale de los auriculares */
+.gio-loop{padding:13px;border:1px solid var(--gio-line);background:rgba(128,128,128,.04)}
+.gio-loop .gio-inner{border:1px solid var(--gio-line);padding:8px}
+.gio-loop .gio-head{background:linear-gradient(115deg,rgba(128,128,128,.13),transparent 70%)}
+.gio-loop .gio-title{font-size:32px;font-style:italic}
+.gio-loop .gio-play{display:flex;align-items:center;gap:4px;height:22px;margin-top:13px}
+.gio-loop .gio-play i{display:block;width:3px;height:var(--h,10px);background:var(--gio-accent);animation:gio-eq .8s ease-in-out infinite alternate}
+.gio-loop .gio-play i:nth-child(2n){animation-delay:-.3s}.gio-loop .gio-play i:nth-child(3n){animation-delay:-.55s}
+@keyframes gio-eq{to{height:4px;opacity:.45}}
+.gio-loop .gio-foot{border-top:1px solid var(--gio-line)}
+
+/* 04 — ONE MORE GAME: competitivo incluso cuando es por diversión */
+.gio-game{border:1px solid var(--gio-line);background:linear-gradient(135deg,rgba(128,128,128,.09),transparent 65%)}
+.gio-game .gio-head{border-bottom:1px dashed var(--gio-line)}
+.gio-game .gio-title{font-family:Arial,sans-serif;font-weight:900;letter-spacing:-2px;text-transform:uppercase}
+.gio-game .gio-score{float:right;color:var(--gio-accent);font:900 10px/1.3 Arial,sans-serif;letter-spacing:1px;text-align:right}
+.gio-game .gio-body{padding-top:19px}
+.gio-game .gio-foot{justify-content:flex-start}
+.gio-game .gio-tag{border-radius:0}
+
+/* 05 — PUSH: skate, calle y ratos para despejarse */
+.gio-skate{border-top:2px solid var(--gio-accent);transform:rotate(-.35deg);background:rgba(128,128,128,.045)}
+.gio-skate .gio-head{padding-left:28px}
+.gio-skate .gio-title{font-weight:400;font-style:italic;font-size:42px}
+.gio-skate .gio-body{padding-left:28px;border-left:1px solid var(--gio-line);margin-left:22px}
+.gio-skate .gio-foot{padding-left:28px}
+.gio-skate .gio-tag{transform:skew(-8deg)}
+
+/* 06 — NOTAS EN EL MARGEN: ideas, letras y borradores */
+.gio-notes{background:repeating-linear-gradient(180deg,transparent 0 27px,var(--gio-line) 27px 28px);border-top:1px solid var(--gio-line);border-bottom:1px solid var(--gio-line)}
+.gio-notes .gio-head{padding-bottom:19px}
+.gio-notes .gio-kicker{font-family:Georgia,serif;font-style:italic;letter-spacing:1px;text-transform:none}
+.gio-notes .gio-title{font-family:Georgia,serif;font-weight:400}
+.gio-notes .gio-body{padding-top:10px}
+.gio-notes .gio-copy{max-width:540px}
+.gio-notes .gio-foot{border-top:1px solid var(--gio-line);margin-top:12px}
+
+/* 07 — DE LAFE A LA: raíces y una ciudad nueva */
+.gio-route{border:1px solid var(--gio-line)}
+.gio-route .gio-head{padding-bottom:20px}
+.gio-route .gio-routebar{display:flex;align-items:center;gap:9px;padding:11px 23px;border-top:1px solid var(--gio-line);border-bottom:1px solid var(--gio-line);font:700 8px/1.3 Arial,sans-serif;letter-spacing:1.5px;text-transform:uppercase}
+.gio-route .gio-routebar span:nth-child(2){flex:1;height:1px;background:var(--gio-accent)}
+.gio-route .gio-routebar b{color:var(--gio-accent)}
+.gio-route .gio-title{font-size:36px}
+
+/* 08 — BATTLE MODE: el momento de salir a competir */
+.gio-battle{background:linear-gradient(105deg,rgba(128,128,128,.11),transparent 80%);border-left:5px solid var(--gio-accent)}
+.gio-battle .gio-head{padding-bottom:10px}
+.gio-battle .gio-title{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;font-size:clamp(30px,6vw,48px);letter-spacing:-2px}
+.gio-battle .gio-round{float:right;font:900 9px/1 Arial,sans-serif;letter-spacing:2px;color:var(--gio-accent)}
+.gio-battle .gio-body{padding-top:12px}
+.gio-battle .gio-foot{border-top:1px solid var(--gio-line)}
+
+/* 09 — SIDE A: escuchar, descubrir y compartir música */
+.gio-sidea{border-radius:2px;background:rgba(128,128,128,.055);overflow:hidden}
+.gio-sidea .gio-head{padding-left:28px;border-left:7px solid var(--gio-accent)}
+.gio-sidea .gio-title{font-family:Georgia,serif;font-weight:400;font-size:35px}
+.gio-sidea .gio-body{padding-left:35px}
+.gio-sidea .gio-foot{background:rgba(128,128,128,.06)}
+
+/* 10 — USC, 08:15: clases, idiomas y vida universitaria */
+.gio-campus{border:1px solid var(--gio-line);background:linear-gradient(180deg,rgba(128,128,128,.07),transparent 55%)}
+.gio-campus .gio-head{display:flex;align-items:flex-start;justify-content:space-between;gap:16px}
+.gio-campus .gio-title{font-family:Arial,sans-serif;font-weight:800;font-size:30px}
+.gio-campus .gio-time{color:var(--gio-accent);font:700 10px/1.4 monospace;text-align:right;white-space:nowrap}
+.gio-campus .gio-body{border-top:1px solid var(--gio-line)}
+.gio-campus .gio-foot{letter-spacing:1px}
+
+/* 11 — LOST IN TRANSLATION: inglés imperfecto y humor cotidiano */
+.gio-english{border:1px dashed var(--gio-line);background:rgba(128,128,128,.035)}
+.gio-english .gio-head{padding-bottom:9px}
+.gio-english .gio-title{font-family:Arial,sans-serif;font-weight:900;font-size:34px;letter-spacing:-1.5px}
+.gio-english .gio-sub{font-size:12px}
+.gio-english .gio-quote{margin:0 23px;padding:12px 14px;border-left:3px solid var(--gio-accent);background:rgba(128,128,128,.07);font:italic 14px/1.5 Georgia,serif}
+.gio-english .gio-body{padding-top:14px}
+
+/* 12 — LA ÚLTIMA: quedarse una ronda más */
+.gio-last{border-top:1px solid var(--gio-line);border-bottom:1px solid var(--gio-line)}
+.gio-last .gio-head{padding-top:25px}
+.gio-last .gio-title{font-size:clamp(35px,7vw,54px);font-weight:400;letter-spacing:-2px}
+.gio-last .gio-title em{color:var(--gio-accent);font-weight:400}
+.gio-last .gio-body{padding-top:8px}
+.gio-last .gio-foot{justify-content:flex-end}
+
+/* 13 — CASA: lo que consiguió junto a su familia */
+.gio-home{border:1px solid var(--gio-line);background:linear-gradient(110deg,rgba(128,128,128,.08),transparent 75%)}
+.gio-home .gio-head{padding-left:28px}
+.gio-home .gio-title{font-family:Georgia,serif;font-weight:400}
+.gio-home .gio-housemark{position:absolute;right:23px;top:24px;color:var(--gio-accent);font:400 24px/1 Georgia,serif}
+.gio-home .gio-body{padding-left:28px;border-left:2px solid var(--gio-accent);margin-left:22px}
+.gio-home .gio-foot{padding-left:28px}
+
+/* 14 — SIN FILTRO: confianza, bromas ácidas y carácter */
+.gio-raw{border:2px solid currentColor}
+.gio-raw .gio-head{padding:16px 20px;background:var(--gio-accent);color:#171717}
+.gio-raw .gio-kicker{color:#171717}
+.gio-raw .gio-kicker:before{background:#171717}
+.gio-raw .gio-sub{color:rgba(0,0,0,.65)}
+.gio-raw .gio-title{font-family:Arial,sans-serif;font-size:34px;font-weight:900;text-transform:uppercase;letter-spacing:-1.5px}
+.gio-raw .gio-body{padding:20px}
+.gio-raw .gio-foot{padding:10px 20px;border-top:1px solid var(--gio-line)}
+
+/* 15 — EN VIVO: escenario, público y energía */
+.gio-live{border-bottom:3px solid var(--gio-accent);background:linear-gradient(120deg,rgba(128,128,128,.11),transparent 72%)}
+.gio-live:before,.gio-live:after{content:"";position:absolute;z-index:-1;top:-50px;width:150px;height:230px;transform:rotate(28deg);background:linear-gradient(180deg,color-mix(in srgb,var(--gio-accent) 19%,transparent),transparent);filter:blur(10px);pointer-events:none}
+.gio-live:before{left:8%}.gio-live:after{right:8%;transform:rotate(-28deg)}
+.gio-live .gio-head{text-align:center;padding-top:25px}
+.gio-live .gio-kicker{justify-content:center}
+.gio-live .gio-title{font-family:Arial,sans-serif;font-weight:900;text-transform:uppercase;letter-spacing:-1.5px}
+.gio-live .gio-title:after{content:"";display:block;width:35px;height:2px;margin:12px auto 0;background:var(--gio-accent)}
+.gio-live .gio-body{text-align:center;padding:18px 30px}
+.gio-live .gio-foot{justify-content:center;border-top:1px solid var(--gio-line)}
+
+@media(prefers-reduced-motion:reduce){.gio-loop .gio-play i{animation:none}.gio-live:before,.gio-live:after{filter:none}}
